@@ -1,0 +1,22 @@
+{
+  "name": "pdf-reader-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-pdf": "^9.1.1",
+    "pdfjs-dist": "4.8.69"
+  },
+  "overrides": {
+    "pdfjs-dist": "4.8.69"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}

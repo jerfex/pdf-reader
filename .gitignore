@@ -1,0 +1,23 @@
+# models
+models/
+backend/models/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+frontend/node_modules/
+
+# ai weights
+*.onnx
+*.bin
+*.pt
+*.gguf
+*.safetensors
+
+.env
+dist/
+build/
